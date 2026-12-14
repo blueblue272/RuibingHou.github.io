@@ -38,21 +38,21 @@ I now maintain the publicly released code for my papers under [@blueblue272](htt
 
 # 📝 Selected Publications 
 
-EMPIRE: Explicit Manipulation Planning as a Learnable Intermediate Representation for Egocentric Hand-Motion Forecasting, Wen Wang, **Ruibing Hou**, Hong Chang, Shiguang Shan, Xilin Chen (AAAI 2026)
+- EMPIRE: Explicit Manipulation Planning as a Learnable Intermediate Representation for Egocentric Hand-Motion Forecasting, Wen Wang, **Ruibing Hou**, Hong Chang, Shiguang Shan, Xilin Chen (AAAI 2026)
 
-AnyMo: Scaling Any-Modality Conditional Motion Generation with Masked Modeling, Yiheng Li, Zhuo Li, **Ruibing Hou**, Yingjie Chen, Hong Chang, Hao Liu, Shiguang Shan (NeurIPS 2026)
+- AnyMo: Scaling Any-Modality Conditional Motion Generation with Masked Modeling, Yiheng Li, Zhuo Li, **Ruibing Hou**, Yingjie Chen, Hong Chang, Hao Liu, Shiguang Shan (NeurIPS 2026)
 
-DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning, Mingshuang Luo, Shuang Liang, Zhengkun Rong, Yuxuan Luo, Tianshu Hu, **Ruibing Hou**, Hong Chang, Yong Li, Yuan Zhang, Mingyuan Gao (SIGGRAPH 2026)
+- DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning, Mingshuang Luo, Shuang Liang, Zhengkun Rong, Yuxuan Luo, Tianshu Hu, **Ruibing Hou**, Hong Chang, Yong Li, Yuan Zhang, Mingyuan Gao (SIGGRAPH 2026)
 
-Revisiting Multimodal Positional Encoding in Vision-Language Models, Jie Huang, Xuejing Liu, Sibo Song, **Ruibing Hou**, Hong Chang, Junyang Lin, Shuai Bai (ICLR 2026)
+- Revisiting Multimodal Positional Encoding in Vision-Language Models, Jie Huang, Xuejing Liu, Sibo Song, **Ruibing Hou**, Hong Chang, Junyang Lin, Shuai Bai (ICLR 2026)
 
-HIS-GPT: Towards 3D Human-In-Scene Multimodal Understanding, Jiahe Zhao, **Ruibing Hou***, Zejie Tian, Hong Chang, Shiguang Shan (ICCV 2025)
+- HIS-GPT: Towards 3D Human-In-Scene Multimodal Understanding, Jiahe Zhao, **Ruibing Hou***, Zejie Tian, Hong Chang, Shiguang Shan (ICCV 2025)
 
-Morph: A Motion-free Physics Optimization Framework for Human Motion Generation, Zhuo Li, Mingshuang Luo, **Ruibing Hou***, Xin Zhao, Hao Liu, Hong Chang, Zimo Liu, Chen Li (ICCV 2025)
+- Morph: A Motion-free Physics Optimization Framework for Human Motion Generation, Zhuo Li, Mingshuang Luo, **Ruibing Hou***, Xin Zhao, Hao Liu, Hong Chang, Zimo Liu, Chen Li (ICCV 2025)
 
-UniPose: A Unified Multimodal Framework for Human Pose Comprehension, Generation and Editing, Yiheng Li, **Ruibing Hou***, Hong Chang, Shiguang Shan, Xilin Chen, (CVPR 2025, Highlight)
+- UniPose: A Unified Multimodal Framework for Human Pose Comprehension, Generation and Editing, Yiheng Li, **Ruibing Hou***, Hong Chang, Shiguang Shan, Xilin Chen, (CVPR 2025, Highlight)
 
-MGPT: An Advanced Multimodal, Multitask Framework for Motion Comprehension and Generation, Mingshuang Luo, **Ruibing Hou***, Zhuo Li, Hong Chang, Zimo Liu, Yaowei Wang, Shiguang Shan, (NeurIPS, 2024)
+- MGPT: An Advanced Multimodal, Multitask Framework for Motion Comprehension and Generation, Mingshuang Luo, **Ruibing Hou***, Zhuo Li, Hong Chang, Zimo Liu, Yaowei Wang, Shiguang Shan, (NeurIPS, 2024)
 
 # 🎖 Honors and Awards
 - 2022 Postdoctoral Innovation Talent Support Program, Ministry of Human Resources and Social Security of PRC (博士后创新人才支持计划)
