@@ -23,7 +23,11 @@ I am currently an Associate Professor in Visual Information Processing and Learn
 
 I now maintain the publicly released code for my papers under [@blueblue272](https://github.com/blueblue272). If a paper links to my former account, `blue-blue272`, please use the repository list above. I no longer have access to the old account.
 
-**Internship and Graduate Student Openings**: I am looking for highly self-motivated interns and graduate students. Ideal candidates should have strong programming skills and a good command of English. If you are interested in research topics such as 3D human modeling and multimodal large models, please feel free to send me your detailed CV. Email: houruibing@ict.ac.cn
+**[ 研究生 ]** 每年招收硕士研究生，请关注计算所7月的保研夏令营、9月的保研考核和3月的考研考核。
+
+**[ 实习生 ]** 长期招收本科、硕士、博士实习生，实习地点为线上或中科院计算所。
+
+**联系邮箱** [houruibing@ict.ac.cn](mailto:houruibing@ict.ac.cn)
 
 
 # 🔥 News
