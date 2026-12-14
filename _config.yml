@@ -8,7 +8,7 @@
 # Site Settings
 title                    : "Ruibing Hou's HomePage"
 description              : "Many a little makes a mickle"
-repository               : "ruibing32/ruibing32.github.io"
+repository               : "blueblue272/RuibingHou.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -21,9 +21,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "RuibingHou"
+  name             : "Ruibing Hou"
   avatar           : "images/android-chrome-512x512.png"
-  bio              : "Institute of Computing Technolog"
+  bio              : "Institute of Computing Technology, CAS"
   location         : "Beijing, China"
   employer         :
   pubmed           : 
@@ -37,7 +37,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : # e.g., "github username"
+  github           : "blueblue272"
   google_plus      :
   keybase          :
   instagram        :
