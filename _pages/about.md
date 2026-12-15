@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently an Associate Professor in Visual Information Processing and Learning (VIPL) group at the Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS). I received my Ph.D. from ICT, CAS in 2022, under the supervision of Prof. Hong Chang. My research interests mainly focus on multimodal large language models and 3D human modeling. Feel free to reach out to me if you have an interest in the relevant topics.
+I am currently an Associate Professor in Visual Information Processing and Learning (VIPL) group at the Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS). I received my Ph.D. from ICT, CAS in 2022, under the supervision of Prof. Hong Chang. My research interests mainly focus on Embodied Intelligence (具身智能). Feel free to reach out to me if you have an interest in the relevant topics.
 
 **Code for my papers** &nbsp; [Browse all repositories on GitHub](https://github.com/blueblue272?tab=repositories)
 
