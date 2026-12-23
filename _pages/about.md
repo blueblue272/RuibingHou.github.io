@@ -19,7 +19,6 @@ redirect_from:
 
 I am currently an Associate Professor in Visual Information Processing and Learning (VIPL) group at the Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS). I received my Ph.D. from ICT, CAS in 2022, under the supervision of Prof. Hong Chang. My research interests mainly focus on Embodied Intelligence (具身智能). Feel free to reach out to me if you have an interest in the relevant topics.
 
-I now maintain the publicly released code for some of my papers under [@blueblue272](https://github.com/blueblue272). If a paper links to my former account, `blue-blue272`, please use the repository list above. I no longer have access to the old account.
 
 **[ 研究生 ]** 每年招收硕士研究生，请关注计算所7月的保研夏令营、9月的保研考核和3月的考研考核。
 
